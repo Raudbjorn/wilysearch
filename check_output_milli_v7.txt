@@ -1,0 +1,3000 @@
+    Checking milli v1.35.0 (/home/svnbjrn/dev/meilisearch/crates/milli)
+error[E0432]: unresolved import `wasm_compat::ExecutorBuilder`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:14:29
+   |
+14 |     PanicCatched, Executor, ExecutorBuilder,
+   |                             ^^^^^^^^^^^^^^^ no `ExecutorBuilder` in `executor::rayon_compat::wasm_compat`
+
+error[E0412]: cannot find type `ExecutorBuilder` in this scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:148:10
+    |
+148 |     impl ExecutorBuilder {
+    |          ^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0412]: cannot find type `ExecutorBuilder` in this scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:163:29
+    |
+163 |         pub fn builder() -> ExecutorBuilder {
+    |                             ^^^^^^^^^^^^^^^ not found in this scope
+
+error[E0425]: cannot find value `ExecutorBuilder` in this scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:164:13
+    |
+164 |             ExecutorBuilder
+    |             ^^^^^^^^^^^^^^^ not found in this scope
+
+warning: unused import: `std::ops::ControlFlow`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/primary_key.rs:2:5
+  |
+2 | use std::ops::ControlFlow;
+  |     ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `#[warn(unused_imports)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused import: `bumpalo::Bump`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/primary_key.rs:5:5
+  |
+5 | use bumpalo::Bump;
+  |     ^^^^^^^^^^^^^
+
+warning: unused import: `serde_json::value::RawValue`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/primary_key.rs:6:5
+  |
+6 | use serde_json::value::RawValue;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `bstr::BString`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/error.rs:6:5
+  |
+6 | use bstr::BString;
+  |     ^^^^^^^^^^^^^
+
+warning: unused import: `crate::storage::heed`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/error.rs:7:5
+  |
+7 | use crate::storage::heed;
+  |     ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused imports: `Error as HeedError` and `MdbError`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/error.rs:8:28
+  |
+8 | use crate::storage::heed::{Error as HeedError, MdbError};
+  |                            ^^^^^^^^^^^^^^^^^^  ^^^^^^^^
+
+warning: unused import: `Result`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/heed_codec/byte_slice_ref.rs:3:57
+  |
+3 | use crate::heed::{BoxedError, BytesDecode, BytesEncode, Result};
+  |                                                         ^^^^^^
+
+warning: unused import: `indexmap::IndexMap`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:11:5
+   |
+11 | use indexmap::IndexMap;
+   |     ^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `DatabaseStat`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:22:40
+   |
+22 | use crate::storage::{CompactionOption, DatabaseStat, EnvClosingEvent, EnvOpenOptions};
+   |                                        ^^^^^^^^^^^^
+
+warning: unused import: `VectorStoreStats`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:46:52
+   |
+46 | use crate::vector::{Embedding, VectorStoreBackend, VectorStoreStats};
+   |                                                    ^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::cell::RefCell`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:7:5
+  |
+7 | use std::cell::RefCell;
+  |     ^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `bumpalo::Bump`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:12:5
+   |
+12 | use bumpalo::Bump;
+   |     ^^^^^^^^^^^^^
+
+warning: unused import: `RenderPromptError`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:17:29
+   |
+17 | use error::{NewPromptError, RenderPromptError};
+   |                             ^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::fields_ids_map::metadata::FieldIdMapWithMetadata`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:21:5
+   |
+21 | use crate::fields_ids_map::metadata::FieldIdMapWithMetadata;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::update::del_add::DelAdd`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:22:5
+   |
+22 | use crate::update::del_add::DelAdd;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crate::GlobalFieldsIdsMap`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/prompt/mod.rs:23:5
+   |
+23 | use crate::GlobalFieldsIdsMap;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `ChannelCongestion`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/mod.rs:93:5
+   |
+93 |     ChannelCongestion, FacetsUpdateBulk, MergeDeladdBtreesetString, MergeDeladdCboRoaringBitmaps,
+   |     ^^^^^^^^^^^^^^^^^
+
+warning: unused import: `ExternalDocumentsIds`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:2:20
+  |
+2 | use crate::{Index, ExternalDocumentsIds};
+  |                    ^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `crossbeam_channel::Sender`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:9:5
+  |
+9 | use crossbeam_channel::Sender;
+  |     ^^^^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `VariableNameStep`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:31:48
+   |
+31 | use crate::progress::{EmbedderStats, Progress, VariableNameStep};
+   |                                                ^^^^^^^^^^^^^^^^
+
+warning: unused imports: `EmbeddingCache` and `Embedding`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:11:21
+   |
+11 | use super::{manual, Embedding, EmbeddingCache};
+   |                     ^^^^^^^^^  ^^^^^^^^^^^^^^
+
+warning: unused imports: `CompositeEmbedderContainsHuggingFace`, `EmbedError`, and `NewEmbedderError`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:14:28
+   |
+14 | use crate::vector::error::{CompositeEmbedderContainsHuggingFace, EmbedError, NewEmbedderError};
+   |                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^  ^^^^^^^^^^  ^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::num::NonZeroUsize`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:12:5
+   |
+12 | use std::num::NonZeroUsize;
+   |     ^^^^^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::sync::Mutex`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:13:5
+   |
+13 | use std::sync::Mutex;
+   |     ^^^^^^^^^^^^^^^^
+
+warning: unused import: `std::path::PathBuf`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/error.rs:2:5
+  |
+2 | use std::path::PathBuf;
+  |     ^^^^^^^^^^^^^^^^^^
+
+warning: unused import: `bumpalo::Bump`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/error.rs:4:5
+  |
+4 | use bumpalo::Bump;
+  |     ^^^^^^^^^^^^^
+
+warning: unused import: `std::borrow::Cow`
+ --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:5:5
+  |
+5 | use std::borrow::Cow;
+  |     ^^^^^^^^^^^^^^^^
+
+error[E0220]: associated type `EItem` not found for `DC`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:637:102
+    |
+637 |     pub fn put_current_with_options<KC2>(&mut self, _flags: PutFlags, _key: &KC2::EItem, _data: &DC::EItem) -> Result<()>
+    |                                                                                                      ^^^^^ there is an associated type `EItem` in the trait `heed_traits::BytesEncode`
+    |
+help: consider restricting type parameter `DC` with trait `BytesEncode`
+    |
+626 | impl<'txn, KC, DC: heed_traits::BytesEncode</* 'a */>> RwIter<'txn, KC, DC> {
+    |                  ++++++++++++++++++++++++++++++++++++
+
+error[E0277]: the size for values of type `Self` cannot be known at compilation time
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:74:47
+   |
+74 |         fn with_min_len(self, _len: usize) -> Self { self }
+   |                                               ^^^^ doesn't have a size known at compile-time
+   |
+   = note: the return type of a function must have a statically known size
+help: consider further restricting `Self`
+   |
+74 |         fn with_min_len(self, _len: usize) -> Self where Self: Sized { self }
+   |                                                    +++++++++++++++++
+
+error[E0277]: the size for values of type `Self` cannot be known at compilation time
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:75:47
+   |
+75 |         fn with_max_len(self, _len: usize) -> Self { self }
+   |                                               ^^^^ doesn't have a size known at compile-time
+   |
+   = note: the return type of a function must have a statically known size
+help: consider further restricting `Self`
+   |
+75 |         fn with_max_len(self, _len: usize) -> Self where Self: Sized { self }
+   |                                                    +++++++++++++++++
+
+error[E0515]: cannot return value referencing function parameter `id`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:1448:13
+     |
+1446 |                 .get(rtxn, &id)?
+     |                            --- `id` is borrowed here
+1447 |                 .ok_or(UserError::UnknownInternalDocumentId { document_id: id })?;
+1448 |             Ok((id, kv))
+     |             ^^^^^^^^^^^^ returns a value referencing data owned by the current function
+
+error[E0308]: mismatched types
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_sort_ascending.rs:48:38
+   |
+48 |             stack: vec![(candidates, iter)],
+   |                                      ^^^^ expected `Take<Empty<Result<(..., ...), ...>>>`, found `Take<RoIter<'_, ..., ...>>`
+   |
+   = note: expected struct `std::iter::Take<std::iter::Empty<std::result::Result<(FacetGroupKey<&[u8]>, FacetGroupValue), memory::Error>>>`
+              found struct `std::iter::Take<memory::RoIter<'_, FacetGroupKeyCodec<BytesRefCodec>, FacetGroupValueCodec>>`
+
+error[E0308]: mismatched types
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_sort_descending.rs:32:38
+   |
+32 |             stack: vec![(candidates, iter, Bound::Included(last_bound))],
+   |                                      ^^^^ expected `Take<Empty<Result<(..., ...), ...>>>`, found `Take<RoIter<'_, ..., ...>>`
+   |
+   = note: expected struct `std::iter::Take<std::iter::Empty<std::result::Result<(FacetGroupKey<&[u8]>, FacetGroupValue), memory::Error>>>`
+              found struct `std::iter::Take<memory::RoIter<'_, FacetGroupKeyCodec<BytesRefCodec>, FacetGroupValueCodec>>`
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:85:42
+    |
+ 85 |             let rtree2 = index.geo_rtree(txn)?.expect("geo candidates but no rtree");
+    |                                --------- ^^^ expected `&RoTxn<'_>`, found `&RoTxn<'_, AnyTls>`
+    |                                |
+    |                                arguments to this method are incorrect
+    |
+    = note: expected reference `&memory::RoTxn<'_, memory::Unspecified>`
+               found reference `&memory::RoTxn<'_, AnyTls>`
+note: method defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:733:12
+    |
+733 |     pub fn geo_rtree(&self, rtxn: &RoTxn<'_>) -> Result<Option<RTree<GeoPoint>>> {
+    |            ^^^^^^^^^        ----------------
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:125:84
+    |
+125 |             .map(|id| -> crate::Result<_> { Ok((id, geo_value(id, lat, lng, index, txn)?)) })
+    |                                                     ---------                      ^^^ expected `&RoTxn<'_>`, found `&RoTxn<'_, AnyTls>`
+    |                                                     |
+    |                                                     arguments to this function are incorrect
+    |
+    = note: expected reference `&memory::RoTxn<'_, memory::Unspecified>`
+               found reference `&memory::RoTxn<'_, AnyTls>`
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:252:15
+    |
+252 | pub(crate) fn geo_value(
+    |               ^^^^^^^^^
+...
+257 |     rtxn: &RoTxn<'_>,
+    |     ----------------
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:245:8
+    |
+245 |     Ok(iter)
+    |     -- ^^^^ expected `RoPrefix<'_, ..., ...>`, found `RoIter<'_, _, Unit>`
+    |     |
+    |     arguments to this enum variant are incorrect
+    |
+    = note: expected struct `memory::RoPrefix<'_, FieldDocIdFacetCodec<OrderedF64Codec>, heed_types::Unit>`
+               found struct `memory::RoIter<'_, _, heed_types::Unit>`
+help: the type constructed contains `memory::RoIter<'_, _, heed_types::Unit>` due to the type of the argument passed
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:245:5
+    |
+245 |     Ok(iter)
+    |     ^^^----^
+    |        |
+    |        this argument influences the type of `Ok`
+note: tuple variant defined here
+   --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/result.rs:554:5
+    |
+554 |     Ok(#[stable(feature = "rust1", since = "1.0.0")] T),
+    |     ^^
+help: try wrapping the expression in `storage::memory::RoPrefix`
+    |
+245 |     Ok(storage::memory::RoPrefix { iter: iter })
+    |        +++++++++++++++++++++++++++++++++      +
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/sort.rs:335:21
+    |
+333 |                 if let Ok(Some((docids, _point))) = next_bucket(
+    |                                                     ----------- arguments to this function are incorrect
+334 |                     index,
+335 |                     rtxn,
+    |                     ^^^^ expected `&RoTxn<'_, AnyTls>`, found `&RoTxn<'_>`
+    |
+    = note: expected reference `&memory::RoTxn<'_, AnyTls>`
+               found reference `&'ctx memory::RoTxn<'ctx, memory::Unspecified>`
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:137:8
+    |
+137 | pub fn next_bucket(
+    |        ^^^^^^^^^^^
+138 |     index: &Index,
+139 |     txn: &RoTxn<heed::AnyTls>,
+    |     -------------------------
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_sort_ascending.rs:108:46
+    |
+108 |                     self.stack.push((bitmap, iter));
+    |                                              ^^^^ expected `Take<Empty<Result<(..., ...), ...>>>`, found `Take<RoIter<'_, ..., ...>>`
+    |
+    = note: expected struct `std::iter::Take<std::iter::Empty<std::result::Result<(FacetGroupKey<&'t [u8]>, FacetGroupValue), memory::Error>>>`
+               found struct `std::iter::Take<memory::RoIter<'_, FacetGroupKeyCodec<BytesRefCodec>, FacetGroupValueCodec>>`
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_sort_descending.rs:112:46
+    |
+112 |                     self.stack.push((bitmap, iter, prev_right_bound));
+    |                                              ^^^^ expected `Take<Empty<Result<(..., ...), ...>>>`, found `Take<RoIter<'_, ..., ...>>`
+    |
+    = note: expected struct `std::iter::Take<std::iter::Empty<std::result::Result<(FacetGroupKey<&'t [u8]>, FacetGroupValue), memory::Error>>>`
+               found struct `std::iter::Take<memory::RoIter<'_, FacetGroupKeyCodec<BytesRefCodec>, FacetGroupValueCodec>>`
+
+warning: unreachable expression
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:942:17
+    |
+939 |                     unimplemented!("GeoJSON polygon filtering is not supported in WASM builds")
+    |                     --------------------------------------------------------------------------- any code following this expression is unreachable
+...
+942 |                 Ok(result)
+    |                 ^^^^^^^^^^ unreachable expression
+    |
+    = note: `#[warn(unreachable_code)]` (part of `#[warn(unused)]`) on by default
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/distinct.rs:99:8
+    |
+ 99 |     Ok(iter)
+    |     -- ^^^^ expected `RoPrefix<'_, ..., ...>`, found `RoIter<'_, _, Unit>`
+    |     |
+    |     arguments to this enum variant are incorrect
+    |
+    = note: expected struct `memory::RoPrefix<'_, FieldDocIdFacetCodec<BytesRefCodec>, heed_types::Unit>`
+               found struct `memory::RoIter<'_, _, heed_types::Unit>`
+help: the type constructed contains `memory::RoIter<'_, _, heed_types::Unit>` due to the type of the argument passed
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/distinct.rs:99:5
+    |
+ 99 |     Ok(iter)
+    |     ^^^----^
+    |        |
+    |        this argument influences the type of `Ok`
+note: tuple variant defined here
+   --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/result.rs:554:5
+    |
+554 |     Ok(#[stable(feature = "rust1", since = "1.0.0")] T),
+    |     ^^
+help: try wrapping the expression in `storage::memory::RoPrefix`
+    |
+ 99 |     Ok(storage::memory::RoPrefix { iter: iter })
+    |        +++++++++++++++++++++++++++++++++      +
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/distinct.rs:117:8
+    |
+117 |     Ok(iter)
+    |     -- ^^^^ expected `RoPrefix<'_, ..., ...>`, found `RoIter<'_, _, _>`
+    |     |
+    |     arguments to this enum variant are incorrect
+    |
+    = note: expected struct `memory::RoPrefix<'_, FieldDocIdFacetCodec<BytesRefCodec>, heed_types::Str>`
+               found struct `memory::RoIter<'_, _, _>`
+help: the type constructed contains `memory::RoIter<'_, _, _>` due to the type of the argument passed
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/distinct.rs:117:5
+    |
+117 |     Ok(iter)
+    |     ^^^----^
+    |        |
+    |        this argument influences the type of `Ok`
+note: tuple variant defined here
+   --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/result.rs:554:5
+    |
+554 |     Ok(#[stable(feature = "rust1", since = "1.0.0")] T),
+    |     ^^
+help: try wrapping the expression in `storage::memory::RoPrefix`
+    |
+117 |     Ok(storage::memory::RoPrefix { iter: iter })
+    |        +++++++++++++++++++++++++++++++++      +
+
+error[E0308]: mismatched types
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/geo_sort.rs:62:13
+   |
+60 |         fill_cache(
+   |         ---------- arguments to this function are incorrect
+61 |             ctx.index,
+62 |             ctx.txn,
+   |             ^^^^^^^ expected `&RoTxn<'_, AnyTls>`, found `&RoTxn<'_>`
+   |
+   = note: expected reference `&memory::RoTxn<'_, AnyTls>`
+              found reference `&memory::RoTxn<'_, memory::Unspecified>`
+note: function defined here
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:66:8
+   |
+66 | pub fn fill_cache(
+   |        ^^^^^^^^^^
+67 |     index: &Index,
+68 |     txn: &RoTxn<heed::AnyTls>,
+   |     -------------------------
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/geo_sort.rs:121:13
+    |
+119 |         next_bucket(
+    |         ----------- arguments to this function are incorrect
+120 |             ctx.index,
+121 |             ctx.txn,
+    |             ^^^^^^^ expected `&RoTxn<'_, AnyTls>`, found `&RoTxn<'_>`
+    |
+    = note: expected reference `&memory::RoTxn<'_, AnyTls>`
+               found reference `&'ctx memory::RoTxn<'ctx, memory::Unspecified>`
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/documents/geo_sort.rs:137:8
+    |
+137 | pub fn next_bucket(
+    |        ^^^^^^^^^^^
+138 |     index: &Index,
+139 |     txn: &RoTxn<heed::AnyTls>,
+    |     -------------------------
+
+error[E0308]: `?` operator has incompatible types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/bulk.rs:347:30
+    |
+347 |             sub_writers.push(writer_into_reader(cur_writer)?);
+    |                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ expected `Reader<BufReader<TempFile>>`, found `Reader<Cursor<Vec<u8>>>`
+    |
+    = note: `?` operator cannot convert from `grenad::Reader<std::io::Cursor<std::vec::Vec<u8>>>` to `grenad::Reader<BufReader<TempFile>>`
+    = note: expected struct `grenad::Reader<BufReader<TempFile>>`
+               found struct `grenad::Reader<std::io::Cursor<std::vec::Vec<u8>>>`
+
+error[E0599]: no method named `del_current` found for struct `memory::RoIter<'txn, KC, DC>` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/new_incremental.rs:169:52
+    |
+169 | ...                   unsafe { parent_it.del_current()? };
+    |                                          ^^^^^^^^^^^ method not found in `memory::RoIter<'_, FacetGroupKeyCodec<BytesRefCodec>, heed_types::DecodeIgnore>`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:548:1
+    |
+548 | pub struct RoIter<'txn, KC, DC> {
+    | ------------------------------- method `del_current` not found for this struct
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/mod.rs:166:30
+    |
+166 |         if self.data_size >= (self.database.len(wtxn)? / 500) {
+    |            --------------    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ expected `u64`, found `usize`
+    |            |
+    |            expected because this is `u64`
+    |
+help: you can convert a `usize` to a `u64` and panic if the converted value doesn't fit
+    |
+166 |         if self.data_size >= ((self.database.len(wtxn)? / 500)).try_into().unwrap() {
+    |                              +                                +++++++++++++++++++++
+
+error[E0277]: expected a `Fn()` closure, found `bool`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:523:13
+    |
+517 |         let transform = Transform::new(
+    |                         -------------- required by a bound introduced by this call
+...
+523 |             false,
+    |             ^^^^^ expected an `Fn()` closure, found `bool`
+    |
+    = help: the trait `Fn()` is not implemented for `bool`
+    = note: wrap the `bool` in a closure with no arguments: `|| { /* code */ }`
+note: required by a bound in `Transform::new`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:94:37
+    |
+ 88 |     pub fn new(
+    |            --- required by a bound in this associated function
+...
+ 94 |         _must_stop_processing: impl Fn() -> bool + Sync + Send + 'static,
+    |                                     ^^^^^^^^^^^^ required by this bound in `Transform::new`
+
+error[E0599]: no method named `prepare_for_documents_reindexing` found for struct `Transform` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:527:32
+    |
+527 |         let output = transform.prepare_for_documents_reindexing(self.wtxn, settings_diff)?;
+    |                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:85:1
+    |
+ 85 | pub struct Transform;
+    | -------------------- method `prepare_for_documents_reindexing` not found for this struct
+    |
+help: there is a method `prepare_for_reindexing` with a similar name
+    |
+527 -         let output = transform.prepare_for_documents_reindexing(self.wtxn, settings_diff)?;
+527 +         let output = transform.prepare_for_reindexing(self.wtxn, settings_diff)?;
+    |
+
+error[E0599]: no function or associated item named `default` found for struct `IndexDocumentsConfig` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:535:35
+    |
+535 |             IndexDocumentsConfig::default(),
+    |                                   ^^^^^^^ function or associated item not found in `IndexDocumentsConfig`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:32:1
+    |
+ 32 | pub struct IndexDocumentsConfig {
+    | ------------------------------- function or associated item `default` not found for this struct
+    |
+    = help: items from traits can only be used if the trait is implemented and in scope
+    = note: the following traits define an item `default`, perhaps you need to implement one of them:
+            candidate #1: `std::default::Default`
+            candidate #2: `tinyvec::array::Array`
+
+error[E0061]: this function takes 5 arguments but 8 arguments were supplied
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:531:32
+    |
+531 |         let indexing_builder = IndexDocuments::new(
+    |                                ^^^^^^^^^^^^^^^^^^^
+...
+537 |             &should_abort,
+    |             ------------- unexpected argument #6 of type `&&FA`
+538 |             embedder_stats,
+    |             -------------- unexpected argument #7 of type `&Arc<EmbedderStats>`
+539 |             embedder_ip_policy,
+    |             ------------------ unexpected argument #8 of type `&IpPolicy`
+    |
+note: expected `Shared<AtomicBool>`, found `&&FP`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:536:13
+    |
+536 |             &progress_callback,
+    |             ^^^^^^^^^^^^^^^^^^
+    = note: expected struct `Arc<AtomicBool>`
+            found reference `&&FP`
+note: associated function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:38:12
+    |
+ 38 |     pub fn new(
+    |            ^^^
+...
+ 43 |         should_abort: Arc<AtomicBool>,
+    |         -----------------------------
+help: remove the extra arguments
+    |
+536 -             &progress_callback,
+536 +             /* Arc<AtomicBool> */,
+    |
+
+error[E0599]: no method named `execute_raw` found for struct `index_documents::IndexDocuments<'t, 'u, 'i>` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:542:26
+    |
+542 |         indexing_builder.execute_raw(output)?;
+    |                          ^^^^^^^^^^^
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:23:1
+    |
+ 23 | pub struct IndexDocuments<'t, 'u, 'i> {
+    | ------------------------------------- method `execute_raw` not found for this struct
+    |
+help: there is a method `execute` with a similar name, but with different arguments
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:74:5
+    |
+ 74 |     pub fn execute(self) -> Result<DocumentAdditionResult> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0308]: arguments to this function are incorrect
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/word_prefix_docids.rs:55:40
+    |
+ 55 |         let mut prefix_docids_sorter = create_sorter(
+    |                                        ^^^^^^^^^^^^^
+...
+ 60 |             self.max_nb_chunks,
+    |             ------------------ argument #5 of type `std::option::Option<u32>` is missing
+ 61 |             self.max_memory,
+ 62 |             true,
+    |             ---- unexpected argument #7 of type `bool`
+    |
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:164:8
+    |
+164 | pub fn create_sorter<F>(
+    |        ^^^^^^^^^^^^^
+...
+169 |     _chunk_fusion_level: Option<u32>,
+    |     --------------------------------
+help: did you mean
+    |
+ 55 ~         let mut prefix_docids_sorter = create_sorter(
+ 56 +             grenad::SortAlgorithm::Unstable,
+ 57 +             MergeDeladdCboRoaringBitmaps,
+ 58 +             self.chunk_compression_type,
+ 59 +             self.chunk_compression_level,
+ 60 +             /* std::option::Option<u32> */,
+ 61 +             self.max_memory,
+ 62 +             self.max_nb_chunks,
+ 63 ~         );
+    |
+
+error[E0599]: no method named `lazily_decode_data` found for struct `RwIter<'txn, KC, DC>` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/word_prefix_docids.rs:114:69
+    |
+114 |         let mut iter = self.word_prefix_docids.iter_mut(self.wtxn)?.lazily_decode_data();
+    |                                                                     ^^^^^^^^^^^^^^^^^^ method not found in `RwIter<'_, heed_types::Str, CboRoaringBitmapCodec>`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:618:1
+    |
+618 | pub struct RwIter<'txn, KC, DC> {
+    | ------------------------------- method `lazily_decode_data` not found for this struct
+
+error[E0061]: this function takes 3 arguments but 6 arguments were supplied
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/word_prefix_docids.rs:126:9
+    |
+126 |         write_sorter_into_database(
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+130 |             database_is_empty,
+    |             ----------------- unexpected argument #4 of type `bool`
+131 |             deladd_serialize_add_side,
+    |             ------------------------- unexpected argument #5 of type `for<'a, 'b> fn(&'a [u8], &'b mut std::vec::Vec<u8>) -> std::result::Result<&'a [u8], error::Error> {deladd_serialize_add_side}`
+132 |             merge_deladd_cbo_roaring_bitmaps_into_cbo_roaring_bitmap,
+    |             -------------------------------------------------------- unexpected argument #6 of type `for<'a, 'b, 'c, 'd> fn(&'a [&'b [u8]], &'c [&'d [u8]]) -> std::result::Result<Cow<'static, [u8]>, Box<(dyn StdError + Send + Sync + 'static)>> {merge_deladd_cbo_roaring_bitmaps_into_cbo_roaring_bitmap}`
+    |
+note: expected `&Database<Bytes, Bytes>`, found `&Database<Str, CboRoaringBitmapCodec>`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/word_prefix_docids.rs:128:13
+    |
+128 |             &self.word_prefix_docids,
+    |             ^^^^^^^^^^^^^^^^^^^^^^^^
+    = note: expected reference `&memory::Database<heed_types::Bytes, heed_types::Bytes>`
+               found reference `&memory::Database<heed_types::Str, CboRoaringBitmapCodec>`
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:176:8
+    |
+176 | pub fn write_sorter_into_database<F>(
+    |        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+177 |     _sorter: grenad::Sorter<F>,
+178 |     _database: &crate::storage::Database<crate::storage::Bytes, crate::storage::Bytes>,
+    |     ----------------------------------------------------------------------------------
+help: remove the extra arguments
+    |
+128 ~             /* &memory::Database<heed_types::Bytes, heed_types::Bytes> */,
+129 ~             self.wtxn,
+    |
+
+error[E0308]: arguments to this function are incorrect
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/words_prefix_integer_docids.rs:61:48
+    |
+ 61 |         let mut prefix_integer_docids_sorter = create_sorter(
+    |                                                ^^^^^^^^^^^^^
+...
+ 66 |             self.max_nb_chunks,
+    |             ------------------ argument #5 of type `std::option::Option<u32>` is missing
+ 67 |             self.max_memory,
+ 68 |             true,
+    |             ---- unexpected argument #7 of type `bool`
+    |
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:164:8
+    |
+164 | pub fn create_sorter<F>(
+    |        ^^^^^^^^^^^^^
+...
+169 |     _chunk_fusion_level: Option<u32>,
+    |     --------------------------------
+help: did you mean
+    |
+ 61 ~         let mut prefix_integer_docids_sorter = create_sorter(
+ 62 +             grenad::SortAlgorithm::Unstable,
+ 63 +             MergeDeladdCboRoaringBitmaps,
+ 64 +             self.chunk_compression_type,
+ 65 +             self.chunk_compression_level,
+ 66 +             /* std::option::Option<u32> */,
+ 67 +             self.max_memory,
+ 68 +             self.max_nb_chunks,
+ 69 ~         );
+    |
+
+error[E0599]: no method named `lazily_decode_data` found for struct `RwIter<'txn, KC, DC>` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/words_prefix_integer_docids.rs:149:70
+    |
+149 |             let mut iter = self.prefix_database.iter_mut(self.wtxn)?.lazily_decode_data();
+    |                                                                      ^^^^^^^^^^^^^^^^^^ method not found in `RwIter<'_, StrBEU16Codec, CboRoaringBitmapCodec>`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:618:1
+    |
+618 | pub struct RwIter<'txn, KC, DC> {
+    | ------------------------------- method `lazily_decode_data` not found for this struct
+
+error[E0061]: this function takes 3 arguments but 6 arguments were supplied
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/words_prefix_integer_docids.rs:161:9
+    |
+161 |         write_sorter_into_database(
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+...
+165 |             database_is_empty,
+    |             ----------------- unexpected argument #4 of type `bool`
+166 |             deladd_serialize_add_side,
+    |             ------------------------- unexpected argument #5 of type `for<'a, 'b> fn(&'a [u8], &'b mut std::vec::Vec<u8>) -> std::result::Result<&'a [u8], error::Error> {deladd_serialize_add_side}`
+167 |             merge_deladd_cbo_roaring_bitmaps_into_cbo_roaring_bitmap,
+    |             -------------------------------------------------------- unexpected argument #6 of type `for<'a, 'b, 'c, 'd> fn(&'a [&'b [u8]], &'c [&'d [u8]]) -> std::result::Result<Cow<'static, [u8]>, Box<(dyn StdError + Send + Sync + 'static)>> {merge_deladd_cbo_roaring_bitmaps_into_cbo_roaring_bitmap}`
+    |
+note: expected `&Database<Bytes, Bytes>`, found `&Database<StrBEU16Codec, ...>`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/words_prefix_integer_docids.rs:163:13
+    |
+163 |             &self.prefix_database,
+    |             ^^^^^^^^^^^^^^^^^^^^^
+    = note: expected reference `&memory::Database<heed_types::Bytes, heed_types::Bytes>`
+               found reference `&memory::Database<StrBEU16Codec, CboRoaringBitmapCodec>`
+note: function defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/index_documents_wasm.rs:176:8
+    |
+176 | pub fn write_sorter_into_database<F>(
+    |        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+177 |     _sorter: grenad::Sorter<F>,
+178 |     _database: &crate::storage::Database<crate::storage::Bytes, crate::storage::Bytes>,
+    |     ----------------------------------------------------------------------------------
+help: remove the extra arguments
+    |
+163 ~             /* &memory::Database<heed_types::Bytes, heed_types::Bytes> */,
+164 ~             self.wtxn,
+    |
+
+error[E0599]: no method named `put_current` found for struct `RwIter<'txn, KC, DC>` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/db.rs:413:20
+    |
+413 |                 it.put_current(
+    |                 ---^^^^^^^^^^^
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:618:1
+    |
+618 | pub struct RwIter<'txn, KC, DC> {
+    | ------------------------------- method `put_current` not found for this struct
+    |
+help: there is a method `del_current` with a similar name, but with different arguments
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:627:5
+    |
+627 |     pub fn del_current(&mut self) -> Result<bool> {
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `Rest` found for enum `SubEmbedderOptions` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:132:44
+    |
+132 |                 if let SubEmbedderOptions::Rest(embedder_options) = &embedder_options.index {
+    |                                            ^^^^ variant or associated item not found in `SubEmbedderOptions`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+    |
+ 46 | pub enum SubEmbedderOptions {
+    | --------------------------- variant or associated item `Rest` not found for this enum
+
+error[E0599]: no variant or associated item named `Rest` found for enum `embedder::EmbedderOptions` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:150:30
+    |
+104 | pub enum EmbedderOptions {
+    | ------------------------ variant or associated item `Rest` not found for this enum
+...
+150 |             EmbedderOptions::Rest(embedder_options) => {
+    |                              ^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+
+error[E0599]: no variant or associated item named `Rest` found for enum `SubEmbedderOptions` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:154:44
+    |
+154 |                 if let SubEmbedderOptions::Rest(embedder_options) = &embedder_options.index {
+    |                                            ^^^^ variant or associated item not found in `SubEmbedderOptions`
+    |
+   ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+    |
+ 46 | pub enum SubEmbedderOptions {
+    | --------------------------- variant or associated item `Rest` not found for this enum
+
+error[E0277]: the trait bound `manual::EmbedderOptions: std::default::Default` is not satisfied
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:172:32
+    |
+172 |             Self::UserProvided(Default::default())
+    |                                ^^^^^^^^^^^^^^^^^^ the trait `std::default::Default` is not implemented for `manual::EmbedderOptions`
+    |
+help: consider annotating `manual::EmbedderOptions` with `#[derive(Default)]`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/manual.rs:17:1
+    |
+ 17 + #[derive(Default)]
+ 18 | pub struct EmbedderOptions {
+    |
+
+error[E0599]: no variant or associated item named `RestInternalServerError` found for enum `EmbedErrorKind` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/error.rs:232:35
+    |
+ 55 | pub enum EmbedErrorKind {
+    | ----------------------- variant or associated item `RestInternalServerError` not found for this enum
+...
+232 |             kind: EmbedErrorKind::RestInternalServerError(code, error_response),
+    |                                   ^^^^^^^^^^^^^^^^^^^^^^^ variant or associated item not found in `EmbedErrorKind`
+
+error[E0599]: no variant or associated item named `RestOtherStatusCode` found for enum `EmbedErrorKind` in the current scope
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/error.rs:239:35
+    |
+ 55 | pub enum EmbedErrorKind {
+    | ----------------------- variant or associated item `RestOtherStatusCode` not found for this enum
+...
+239 |             kind: EmbedErrorKind::RestOtherStatusCode(code, error_response),
+    |                                   ^^^^^^^^^^^^^^^^^^^ variant or associated item not found in `EmbedErrorKind`
+
+error[E0599]: no method named `embed_index_ref_fragments` found for reference `&embedder::Embedder` in the current scope
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/session.rs:79:18
+   |
+79 |         embedder.embed_index_ref_fragments(inputs, threads, embedder_stats)
+   |                  ^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: there is a method `embed_index_ref` with a similar name
+   |
+79 -         embedder.embed_index_ref_fragments(inputs, threads, embedder_stats)
+79 +         embedder.embed_index_ref(inputs, threads, embedder_stats)
+   |
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1056:46
+     |
+1056 |                 Setting::Set(EmbedderSource::OpenAi) | Setting::Reset => {
+     |                                              ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1067:46
+     |
+1067 |                 Setting::Set(EmbedderSource::OpenAi) | Setting::Reset => {}
+     |                                              ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `HuggingFace` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1236:38
+     |
+1236 |         Setting::Set(EmbedderSource::HuggingFace) => {
+     |                                      ^^^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `HuggingFace` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1250:38
+     |
+1250 |         Setting::Set(EmbedderSource::Ollama) => {
+     |                                      ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1264:38
+     |
+1264 |         Setting::Set(EmbedderSource::OpenAi) | Setting::Reset => {
+     |                                      ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Rest` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1278:38
+     |
+1278 |         Setting::Set(EmbedderSource::Rest) => {
+     |                                      ^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Rest` not found for this enum
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1308:38
+     |
+1308 |         Setting::Set(EmbedderSource::Composite) => {
+     |                                      ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1718:50
+     |
+1718 |             source: Setting::Set(EmbedderSource::OpenAi),
+     |                                                  ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1741:33
+     |
+1741 |                 EmbedderSource::Composite | EmbedderSource::UserProvided,
+     |                                 ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1748:33
+     |
+1748 |                 EmbedderSource::OpenAi
+     |                                 ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `HuggingFace` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1749:35
+     |
+1749 |                 | EmbedderSource::HuggingFace
+     |                                   ^^^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `HuggingFace` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1750:35
+     |
+1750 |                 | EmbedderSource::Ollama
+     |                                   ^^^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no variant or associated item named `Rest` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1751:35
+     |
+1751 |                 | EmbedderSource::Rest,
+     |                                   ^^^^ variant or associated item not found in `EmbedderSource`
+...
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Rest` not found for this enum
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1791:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+...
+1791 |             EmbedderSource::OpenAi => "openAi",
+     |                             ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `HuggingFace` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1792:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `HuggingFace` not found for this enum
+...
+1792 |             EmbedderSource::HuggingFace => "huggingFace",
+     |                             ^^^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1794:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Ollama` not found for this enum
+...
+1794 |             EmbedderSource::Ollama => "ollama",
+     |                             ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1797:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+...
+1797 |             EmbedderSource::Composite => "composite",
+     |                             ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `embedder::EmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2015:37
+     |
+2015 |             super::EmbedderOptions::OpenAi(options) => Self::from_openai(
+     |                                     ^^^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:104:1
+     |
+ 104 | pub enum EmbedderOptions {
+     | ------------------------ variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `embedder::EmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2021:37
+     |
+2021 |             super::EmbedderOptions::Ollama(options) => Self::from_ollama(
+     |                                     ^^^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:104:1
+     |
+ 104 | pub enum EmbedderOptions {
+     | ------------------------ variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no function or associated item named `from_openai` found for struct `EmbeddingSettings` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2015:62
+     |
+  28 | pub struct EmbeddingSettings {
+     | ---------------------------- function or associated item `from_openai` not found for this struct
+...
+2015 |             super::EmbedderOptions::OpenAi(options) => Self::from_openai(
+     |                                                              ^^^^^^^^^^^ function or associated item not found in `EmbeddingSettings`
+     |
+note: if you're trying to build a new `EmbeddingSettings`, consider using `EmbeddingSettings::from_user_provided` which returns `EmbeddingSettings`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1908:5
+     |
+1908 | /     fn from_user_provided(
+1909 | |         manual::EmbedderOptions { dimensions, distribution }: manual::EmbedderOptions,
+1910 | |         quantized: Option<bool>,
+1911 | |     ) -> Self {
+     | |_____________^
+
+error[E0599]: no function or associated item named `from_ollama` found for struct `EmbeddingSettings` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2021:62
+     |
+  28 | pub struct EmbeddingSettings {
+     | ---------------------------- function or associated item `from_ollama` not found for this struct
+...
+2021 |             super::EmbedderOptions::Ollama(options) => Self::from_ollama(
+     |                                                              ^^^^^^^^^^^ function or associated item not found in `EmbeddingSettings`
+     |
+note: if you're trying to build a new `EmbeddingSettings`, consider using `EmbeddingSettings::from_user_provided` which returns `EmbeddingSettings`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1908:5
+     |
+1908 | /     fn from_user_provided(
+1909 | |         manual::EmbedderOptions { dimensions, distribution }: manual::EmbedderOptions,
+1910 | |         quantized: Option<bool>,
+1911 | |     ) -> Self {
+     | |_____________^
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2039:58
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+...
+2039 |                     source: Setting::Set(EmbedderSource::Composite),
+     |                                                          ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2087:33
+     |
+2087 |             SubEmbedderOptions::OpenAi(embedder_options) => EmbeddingSettings::from_openai(
+     |                                 ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2093:33
+     |
+2093 |             SubEmbedderOptions::Ollama(embedder_options) => EmbeddingSettings::from_ollama(
+     |                                 ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no function or associated item named `from_openai` found for struct `EmbeddingSettings` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2087:80
+     |
+  28 | pub struct EmbeddingSettings {
+     | ---------------------------- function or associated item `from_openai` not found for this struct
+...
+2087 |             SubEmbedderOptions::OpenAi(embedder_options) => EmbeddingSettings::from_openai(
+     |                                                                                ^^^^^^^^^^^ function or associated item not found in `EmbeddingSettings`
+     |
+note: if you're trying to build a new `EmbeddingSettings`, consider using `EmbeddingSettings::from_user_provided` which returns `EmbeddingSettings`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1908:5
+     |
+1908 | /     fn from_user_provided(
+1909 | |         manual::EmbedderOptions { dimensions, distribution }: manual::EmbedderOptions,
+1910 | |         quantized: Option<bool>,
+1911 | |     ) -> Self {
+     | |_____________^
+
+error[E0599]: no function or associated item named `from_ollama` found for struct `EmbeddingSettings` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2093:80
+     |
+  28 | pub struct EmbeddingSettings {
+     | ---------------------------- function or associated item `from_ollama` not found for this struct
+...
+2093 |             SubEmbedderOptions::Ollama(embedder_options) => EmbeddingSettings::from_ollama(
+     |                                                                                ^^^^^^^^^^^ function or associated item not found in `EmbeddingSettings`
+     |
+note: if you're trying to build a new `EmbeddingSettings`, consider using `EmbeddingSettings::from_user_provided` which returns `EmbeddingSettings`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1908:5
+     |
+1908 | /     fn from_user_provided(
+1909 | |         manual::EmbedderOptions { dimensions, distribution }: manual::EmbedderOptions,
+1910 | |         quantized: Option<bool>,
+1911 | |     ) -> Self {
+     | |_____________^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2209:33
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+...
+2209 |                 EmbedderSource::OpenAi => {
+     |                                 ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2212:33
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Ollama` not found for this enum
+...
+2212 |                 EmbedderSource::Ollama => {
+     |                                 ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `HuggingFace` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2220:33
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `HuggingFace` not found for this enum
+...
+2220 |                 EmbedderSource::HuggingFace => {
+     |                                 ^^^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Rest` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2227:33
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Rest` not found for this enum
+...
+2227 |                 EmbedderSource::Rest => SubEmbedderOptions::rest(
+     |                                 ^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2239:33
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+...
+2239 |                 EmbedderSource::Composite => {
+     |                                 ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `openai` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2210:41
+     |
+2210 |                     SubEmbedderOptions::openai(model, url, api_key, dimensions, distribution).into()
+     |                                         ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `openai` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `ollama` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2213:41
+     |
+2213 |                     SubEmbedderOptions::ollama(model, url, api_key, dimensions, distribution).into()
+     |                                         ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `ollama` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `rest` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2227:61
+     |
+2227 |                 EmbedderSource::Rest => SubEmbedderOptions::rest(
+     |                                                             ^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `rest` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2288:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `OpenAi` not found for this enum
+...
+2288 |             EmbedderSource::OpenAi => Self::openai(model, url, api_key, dimensions, distribution),
+     |                             ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `HuggingFace` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2294:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `HuggingFace` not found for this enum
+...
+2294 |             EmbedderSource::HuggingFace => {
+     |                             ^^^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2297:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Ollama` not found for this enum
+...
+2297 |             EmbedderSource::Ollama => Self::ollama(model, url, api_key, dimensions, distribution),
+     |                             ^^^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Rest` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2301:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Rest` not found for this enum
+...
+2301 |             EmbedderSource::Rest => Self::rest(
+     |                             ^^^^ variant or associated item not found in `EmbedderSource`
+
+error[E0599]: no variant or associated item named `Composite` found for enum `EmbedderSource` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2312:29
+     |
+1772 | pub enum EmbedderSource {
+     | ----------------------- variant or associated item `Composite` not found for this enum
+...
+2312 |             EmbedderSource::Composite => panic!("nested composite embedders"),
+     |                             ^^^^^^^^^ variant or associated item not found in `EmbedderSource`
+     |
+help: there is an associated function `compose` with a similar name
+    --> /home/svnbjrn/.cargo/registry/src/index.crates.io-1949cf8c6b5b557f/utoipa-5.4.0/src/lib.rs:1334:9
+     |
+1334 | /         fn compose(
+1335 | |             new_generics: Vec<utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>>,
+1336 | |         ) -> utoipa::openapi::RefOr<utoipa::openapi::schema::Schema>;
+     | |_____________________________________________________________________^
+
+error[E0599]: no variant or associated item named `openai` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2288:45
+     |
+2288 |             EmbedderSource::OpenAi => Self::openai(model, url, api_key, dimensions, distribution),
+     |                                             ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `openai` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `ollama` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2297:45
+     |
+2297 |             EmbedderSource::Ollama => Self::ollama(model, url, api_key, dimensions, distribution),
+     |                                             ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `ollama` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `rest` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2301:43
+     |
+2301 |             EmbedderSource::Rest => Self::rest(
+     |                                           ^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `rest` not found for this enum
+     |
+note: if you're trying to build a new `SubEmbedderOptions` consider using one of the following associated functions:
+      vector::settings::<impl SubEmbedderOptions>::from_settings
+      vector::settings::<impl SubEmbedderOptions>::user_provided
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2260:5
+     |
+2260 | /     fn from_settings(
+2261 | |         settings: SubEmbeddingSettings,
+2262 | |         distribution: Setting<DistributionShift>,
+2263 | |     ) -> Self {
+     | |_____________^
+...
+2368 |       fn user_provided(dimensions: usize, distribution: Setting<DistributionShift>) -> Self {
+     |       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2437:33
+     |
+2437 |             SubEmbedderOptions::OpenAi(embedder_options) => Self::OpenAi(embedder_options),
+     |                                 ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2438:33
+     |
+2438 |             SubEmbedderOptions::Ollama(embedder_options) => Self::Ollama(embedder_options),
+     |                                 ^^^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no variant or associated item named `Rest` found for enum `SubEmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2442:33
+     |
+2442 |             SubEmbedderOptions::Rest(embedder_options) => Self::Rest(embedder_options),
+     |                                 ^^^^ variant or associated item not found in `SubEmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/composite.rs:46:1
+     |
+  46 | pub enum SubEmbedderOptions {
+     | --------------------------- variant or associated item `Rest` not found for this enum
+
+error[E0599]: no variant or associated item named `OpenAi` found for enum `embedder::EmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2437:67
+     |
+2437 |             SubEmbedderOptions::OpenAi(embedder_options) => Self::OpenAi(embedder_options),
+     |                                                                   ^^^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:104:1
+     |
+ 104 | pub enum EmbedderOptions {
+     | ------------------------ variant or associated item `OpenAi` not found for this enum
+
+error[E0599]: no variant or associated item named `Ollama` found for enum `embedder::EmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2438:67
+     |
+2438 |             SubEmbedderOptions::Ollama(embedder_options) => Self::Ollama(embedder_options),
+     |                                                                   ^^^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:104:1
+     |
+ 104 | pub enum EmbedderOptions {
+     | ------------------------ variant or associated item `Ollama` not found for this enum
+
+error[E0599]: no variant or associated item named `Rest` found for enum `embedder::EmbedderOptions` in the current scope
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:2442:65
+     |
+2442 |             SubEmbedderOptions::Rest(embedder_options) => Self::Rest(embedder_options),
+     |                                                                 ^^^^ variant or associated item not found in `embedder::EmbedderOptions`
+     |
+    ::: /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:104:1
+     |
+ 104 | pub enum EmbedderOptions {
+     | ------------------------ variant or associated item `Rest` not found for this enum
+
+error[E0599]: no method named `to_vec_copy` found for reference `&TempFile` in the current scope
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/compat/mmap.rs:38:37
+   |
+38 |         Ok(Self::Wasm(Arc::new(file.to_vec_copy()))) // Stub: copy content
+   |                                     ^^^^^^^^^^^ method not found in `&TempFile`
+
+error[E0277]: the size for values of type `Self` cannot be known at compilation time
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:70:27
+   |
+70 |         fn install<OP, R>(self, op: OP) -> R where OP: FnOnce() -> R {
+   |                           ^^^^ doesn't have a size known at compile-time
+   |
+help: consider further restricting `Self`
+   |
+70 |         fn install<OP, R>(self, op: OP) -> R where OP: FnOnce() -> R, Self: Sized {
+   |                                                                     +++++++++++++
+help: function arguments must have a statically known size, borrowed types always have a known size
+   |
+70 |         fn install<OP, R>(&self, op: OP) -> R where OP: FnOnce() -> R {
+   |                           +
+
+error[E0277]: the size for values of type `Self` cannot be known at compilation time
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:74:25
+   |
+74 |         fn with_min_len(self, _len: usize) -> Self { self }
+   |                         ^^^^ doesn't have a size known at compile-time
+   |
+help: consider further restricting `Self`
+   |
+74 |         fn with_min_len(self, _len: usize) -> Self where Self: Sized { self }
+   |                                                    +++++++++++++++++
+help: function arguments must have a statically known size, borrowed types always have a known size
+   |
+74 |         fn with_min_len(&self, _len: usize) -> Self { self }
+   |                         +
+
+error[E0277]: the size for values of type `Self` cannot be known at compilation time
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:75:25
+   |
+75 |         fn with_max_len(self, _len: usize) -> Self { self }
+   |                         ^^^^ doesn't have a size known at compile-time
+   |
+help: consider further restricting `Self`
+   |
+75 |         fn with_max_len(self, _len: usize) -> Self where Self: Sized { self }
+   |                                                    +++++++++++++++++
+help: function arguments must have a statically known size, borrowed types always have a known size
+   |
+75 |         fn with_max_len(&self, _len: usize) -> Self { self }
+   |                         +
+
+error[E0308]: mismatched types
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:92:14
+   |
+89 |         fn zip<Z>(self, zip_op: Z) -> std::iter::Zip<Self, Z>
+   |                -                      ----------------------- expected `std::iter::Zip<Self, Z>` because of return type
+   |                |
+   |                expected this type parameter
+...
+92 |              Iterator::zip(self, zip_op.into_par_iter())
+   |              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ expected `Zip<Self, Z>`, found `Zip<Self, ...>`
+   |
+   = note: expected struct `std::iter::Zip<_, Z>`
+              found struct `std::iter::Zip<_, <Z as IntoParallelIterator>::Iter>`
+help: consider further restricting this bound
+   |
+90 |         where Z: IntoParallelIterator<Iter = Z>, Self: Sized
+   |                                      ++++++++++
+
+error: the `Self` constructor can only be used with tuple or unit structs
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:150:13
+    |
+150 |             Self
+    |             ^^^^
+
+error: the `Self` constructor can only be used with tuple or unit structs
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/executor/rayon_compat.rs:153:13
+    |
+153 |             Self
+    |             ^^^^
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:195:32
+    |
+195 |         DatabaseOptions { env: self.clone(), name: None, _types: PhantomData }
+    |                                ^^^^^^^^^^^^ expected `Env<T>`, found `&Env<T>`
+    |
+    = note: expected struct `memory::Env<_>`
+            found reference `&memory::Env<_>`
+note: `memory::Env<T>` does not implement `Clone`, so `&memory::Env<T>` was cloned instead
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:195:32
+    |
+195 |         DatabaseOptions { env: self.clone(), name: None, _types: PhantomData }
+    |                                ^^^^
+    = help: `Clone` is not implemented because the trait bound `T: Clone` is not satisfied
+help: consider annotating `memory::Env<T>` with `#[derive(Clone)]`
+    |
+121 + #[derive(Clone)]
+122 | pub struct Env<T = Unspecified> {
+    |
+
+error[E0308]: mismatched types
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:233:13
+    |
+233 |          Ok(file)
+    |          -- ^^^^ expected `File`, found `TempFile`
+    |          |
+    |          arguments to this enum variant are incorrect
+    |
+help: the type constructed contains `TempFile` due to the type of the argument passed
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:233:10
+    |
+233 |          Ok(file)
+    |          ^^^----^
+    |             |
+    |             this argument influences the type of `Ok`
+note: tuple variant defined here
+   --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/core/src/result.rs:554:5
+    |
+554 |     Ok(#[stable(feature = "rust1", since = "1.0.0")] T),
+    |     ^^
+
+error[E0282]: type annotations needed for `memory::Env<_>`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:259:35
+    |
+259 |         Env::open_heapless().map(|e| Env { inner: e.inner, _marker: PhantomData })
+    |         --------------------      ^
+    |         |
+    |         type must be known at this point
+    |
+help: consider giving this closure parameter an explicit type, where the type for type parameter `T` is specified
+    |
+259 |         Env::open_heapless().map(|e: memory::Env<T>| Env { inner: e.inner, _marker: PhantomData })
+    |                                    ++++++++++++++++
+
+error[E0277]: the trait bound `std::vec::Vec<u8>: Borrow<&[u8]>` is not satisfied
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:404:16
+     |
+ 404 |             db.range(prefix_bytes.as_ref()..).take_while(|(k,_)| k.starts_with(prefix_bytes.as_ref()))
+     |                ^^^^^ the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+     |
+     = help: the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+             but trait `Borrow<BStr>` is implemented for it
+     = help: for that trait implementation, expected `BStr`, found `&[u8]`
+note: required by a bound in `BTreeMap::<K, V, A>::range`
+    --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/map.rs:1263:12
+     |
+1260 |     pub fn range<T: ?Sized, R>(&self, range: R) -> Range<'_, K, V>
+     |            ----- required by a bound in this associated function
+...
+1263 |         K: Borrow<T> + Ord,
+     |            ^^^^^^^^^ required by this bound in `BTreeMap::<K, V, A>::range`
+
+error[E0277]: the trait bound `std::vec::Vec<u8>: Borrow<&[u8]>` is not satisfied
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:417:16
+     |
+ 417 |             db.range(prefix_bytes.as_ref()..).take_while(|(k,_)| k.starts_with(prefix_bytes.as_ref()))
+     |                ^^^^^ the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+     |
+     = help: the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+             but trait `Borrow<BStr>` is implemented for it
+     = help: for that trait implementation, expected `BStr`, found `&[u8]`
+note: required by a bound in `BTreeMap::<K, V, A>::range`
+    --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/map.rs:1263:12
+     |
+1260 |     pub fn range<T: ?Sized, R>(&self, range: R) -> Range<'_, K, V>
+     |            ----- required by a bound in this associated function
+...
+1263 |         K: Borrow<T> + Ord,
+     |            ^^^^^^^^^ required by this bound in `BTreeMap::<K, V, A>::range`
+
+error[E0277]: the trait bound `std::vec::Vec<u8>: Borrow<&[u8]>` is not satisfied
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:440:38
+     |
+ 440 |             if let Some((k, v)) = db.range(..=key_bytes.as_ref()).next_back() {
+     |                                      ^^^^^ the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+     |
+     = help: the trait `Borrow<&[u8]>` is not implemented for `std::vec::Vec<u8>`
+             but trait `Borrow<BStr>` is implemented for it
+     = help: for that trait implementation, expected `BStr`, found `&[u8]`
+note: required by a bound in `BTreeMap::<K, V, A>::range`
+    --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/map.rs:1263:12
+     |
+1260 |     pub fn range<T: ?Sized, R>(&self, range: R) -> Range<'_, K, V>
+     |            ----- required by a bound in this associated function
+...
+1263 |         K: Borrow<T> + Ord,
+     |            ^^^^^^^^^ required by this bound in `BTreeMap::<K, V, A>::range`
+
+error[E0283]: type annotations needed
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:455:38
+     |
+ 455 |             if let Some((k, v)) = db.range((Bound::Excluded(key_bytes.as_ref()), Bound::Unbounded)).next() {
+     |                                      ^^^^^ cannot infer type of the type parameter `T` declared on the method `range`
+     |
+     = note: cannot satisfy `_: Ord`
+note: required by a bound in `BTreeMap::<K, V, A>::range`
+    --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/map.rs:1262:12
+     |
+1260 |     pub fn range<T: ?Sized, R>(&self, range: R) -> Range<'_, K, V>
+     |            ----- required by a bound in this associated function
+1261 |     where
+1262 |         T: Ord,
+     |            ^^^ required by this bound in `BTreeMap::<K, V, A>::range`
+help: consider specifying the generic arguments
+     |
+ 455 |             if let Some((k, v)) = db.range::<T, (Bound<&[u8]>, Bound<T>)>((Bound::Excluded(key_bytes.as_ref()), Bound::Unbounded)).next() {
+     |                                           +++++++++++++++++++++++++++++++
+
+error[E0283]: type annotations needed
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:455:38
+     |
+ 455 |             if let Some((k, v)) = db.range((Bound::Excluded(key_bytes.as_ref()), Bound::Unbounded)).next() {
+     |                                      ^^^^^ cannot infer type of the type parameter `T` declared on the method `range`
+     |
+     = note: multiple `impl`s satisfying `std::vec::Vec<u8>: Borrow<_>` found in the following crates: `alloc`, `bstr`, `core`:
+             - impl Borrow<BStr> for std::vec::Vec<u8>;
+             - impl<T, A> Borrow<[T]> for std::vec::Vec<T, A>
+               where A: Allocator;
+             - impl<T> Borrow<T> for T
+               where T: ?Sized;
+note: required by a bound in `BTreeMap::<K, V, A>::range`
+    --> /home/svnbjrn/.rustup/toolchains/1.91.1-x86_64-unknown-linux-gnu/lib/rustlib/src/rust/library/alloc/src/collections/btree/map.rs:1263:12
+     |
+1260 |     pub fn range<T: ?Sized, R>(&self, range: R) -> Range<'_, K, V>
+     |            ----- required by a bound in this associated function
+...
+1263 |         K: Borrow<T> + Ord,
+     |            ^^^^^^^^^ required by this bound in `BTreeMap::<K, V, A>::range`
+help: consider specifying the generic arguments
+     |
+ 455 |             if let Some((k, v)) = db.range::<T, (Bound<&[u8]>, Bound<T>)>((Bound::Excluded(key_bytes.as_ref()), Bound::Unbounded)).next() {
+     |                                           +++++++++++++++++++++++++++++++
+
+warning: unused import: `enum_iterator::Sequence`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/progress.rs:10:5
+   |
+10 | use enum_iterator::Sequence as _;
+   |     ^^^^^^^^^^^^^^^^^^^^^^^
+
+error[E0004]: non-exhaustive patterns: `memory::Error::InvalidDatabaseTyping(_)`, `memory::Error::DatabaseClosing`, `memory::Error::BadTransactionType` and 1 more not covered
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/error.rs:716:15
+    |
+716 |         match error {
+    |               ^^^^^ patterns `memory::Error::InvalidDatabaseTyping(_)`, `memory::Error::DatabaseClosing`, `memory::Error::BadTransactionType` and 1 more not covered
+    |
+note: `memory::Error` defined here
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:16:10
+    |
+ 16 | pub enum Error {
+    |          ^^^^^
+...
+ 26 |     InvalidDatabaseTyping(String),
+    |     --------------------- not covered
+...
+ 30 |     DatabaseClosing,
+    |     --------------- not covered
+ 31 |     #[error("Bad transaction type")]
+ 32 |     BadTransactionType,
+    |     ------------------ not covered
+ 33 |     #[error("Generic error: {0}")]
+ 34 |     Boxed(#[from] BoxedError),
+    |     ----- not covered
+    = note: the matched value is of type `memory::Error`
+help: ensure that all possible cases are being handled by adding a match arm with a wildcard pattern as shown, or multiple match arms
+    |
+740 ~             },
+741 +             _ => todo!()
+    |
+
+warning: unnecessary `unsafe` block
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:225:19
+    |
+225 |         let env = unsafe { options.open(path) }?;
+    |                   ^^^^^^ unnecessary `unsafe` block
+    |
+    = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary `unsafe` block
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:336:19
+    |
+336 |         let env = unsafe { options.open(path.as_ref()) }?;
+    |                   ^^^^^^ unnecessary `unsafe` block
+
+warning: unnecessary `unsafe` block
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:355:9
+    |
+355 |         unsafe { options.flags(heed::EnvFlags::PREV_SNAPSHOT) };
+    |         ^^^^^^ unnecessary `unsafe` block
+
+warning: unnecessary `unsafe` block
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:356:19
+    |
+356 |         let env = unsafe { options.open(path) }?;
+    |                   ^^^^^^ unnecessary `unsafe` block
+
+error[E0515]: cannot return value referencing function parameter `id`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/index.rs:1431:9
+     |
+1431 | /         self.documents
+1432 | |             .get(rtxn, &id)?
+     | |                        --- `id` is borrowed here
+1433 | |             .ok_or(UserError::UnknownInternalDocumentId { document_id: id })
+1434 | |             .map_err(Into::into)
+     | |________________________________^ returns a value referencing data owned by the current function
+
+error[E0502]: cannot borrow `key_buffer` as mutable because it is also borrowed as immutable
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_distribution.rs:141:21
+    |
+141 |                     key_buffer.truncate(mem::size_of::<FieldId>());
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+...
+145 |                         .prefix_iter(self.rtxn, &key_buffer)?
+    |                                                 ----------- immutable borrow occurs here
+...
+150 |                         let (_, count) = normalized_distribution
+    |                                          ----------------------- immutable borrow later used here
+
+error[E0502]: cannot borrow `key_buffer` as mutable because it is also borrowed as immutable
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/facet_distribution.rs:142:21
+    |
+142 |                     key_buffer.extend_from_slice(&docid.to_be_bytes());
+    |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ mutable borrow occurs here
+...
+145 |                         .prefix_iter(self.rtxn, &key_buffer)?
+    |                                                 ----------- immutable borrow occurs here
+...
+150 |                         let (_, count) = normalized_distribution
+    |                                          ----------------------- immutable borrow later used here
+
+warning: value assigned to `resolution` is never read
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:676:25
+    |
+676 |                 let mut resolution = 125;
+    |                         ^^^^^^^^^^
+    |
+    = help: maybe it is overwritten before being read?
+    = note: `#[warn(unused_assignments)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `point`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:708:25
+    |
+708 |                     let point = geo_types::Point::new(base_point[1], base_point[0]);
+    |                         ^^^^^ help: if this is intentional, prefix it with an underscore: `_point`
+    |
+    = note: `#[warn(unused_variables)]` (part of `#[warn(unused)]`) on by default
+
+warning: unused variable: `polygon`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:870:25
+    |
+870 |                     let polygon = geo_types::Polygon::new(
+    |                         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_polygon`
+
+warning: unused variable: `result`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:937:21
+    |
+937 |                 let result = {
+    |                     ^^^^^^ help: if this is intentional, prefix it with an underscore: `_result`
+
+warning: variable does not need to be mutable
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:706:21
+    |
+706 |                 let mut r2 = None;
+    |                     ----^^
+    |                     |
+    |                     help: remove this `mut`
+    |
+    = note: `#[warn(unused_mut)]` (part of `#[warn(unused)]`) on by default
+
+warning: variable does not need to be mutable
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/filter.rs:868:21
+    |
+868 |                 let mut r2 = None;
+    |                     ----^^
+    |                     |
+    |                     help: remove this `mut`
+
+error[E0597]: `level0prefix` does not live long enough
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/mod.rs:71:66
+   |
+59 | pub(crate) fn get_first_facet_value<'t, BoundCodec, DC>(
+   |                                     -- lifetime `'t` defined here
+...
+67 |     let mut level0prefix = vec![];
+   |         ---------------- binding `level0prefix` declared here
+...
+71 |         db.remap_types::<Bytes, DecodeIgnore>().prefix_iter(txn, level0prefix.as_slice())?;
+   |                                                                  ^^^^^^^^^^^^ borrowed value does not live long enough
+...
+74 |         let first_key = FacetGroupKeyCodec::<BoundCodec>::bytes_decode(first_key)
+   |                         --------------------------------------------------------- argument requires that `level0prefix` is borrowed for `'t`
+...
+80 | }
+   | - `level0prefix` dropped here while still borrowed
+
+error[E0597]: `level0prefix` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/facet/mod.rs:95:70
+    |
+ 83 | pub(crate) fn get_last_facet_value<'t, BoundCodec, DC>(
+    |                                    -- lifetime `'t` defined here
+...
+ 91 |     let mut level0prefix = vec![];
+    |         ---------------- binding `level0prefix` declared here
+...
+ 95 |         db.remap_types::<Bytes, DecodeIgnore>().rev_prefix_iter(txn, level0prefix.as_slice())?;
+    |                                                                      ^^^^^^^^^^^^ borrowed value does not live long enough
+...
+ 98 |         let last_key = FacetGroupKeyCodec::<BoundCodec>::bytes_decode(last_key)
+    |                        -------------------------------------------------------- argument requires that `level0prefix` is borrowed for `'t`
+...
+104 | }
+    | - `level0prefix` dropped here while still borrowed
+
+error: lifetime may not live long enough
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:62:39
+   |
+49 | impl<'ctx> DatabaseCache<'ctx> {
+   |      ---- lifetime `'ctx` defined here
+50 |     fn get_value<'v, K1, KC>(
+   |                  -- lifetime `'v` defined here
+...
+62 |         if let Entry::Vacant(entry) = cache.entry(cache_key) {
+   |                                       ^^^^^^^^^^^^^^^^^^^^^^ argument requires that `'v` must outlive `'ctx`
+   |
+   = help: consider adding the following bound: `'v: 'ctx`
+   = note: requirement occurs because of a mutable reference to `HashMap<K1, std::option::Option<Cow<'_, [u8]>>, BuildHasherDefault<FxHasher>>`
+   = note: mutable references are invariant over their type parameter
+   = help: see <https://doc.rust-lang.org/nomicon/subtyping.html> for more information about variance
+
+error: lifetime may not live long enough
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:63:30
+   |
+49 | impl<'ctx> DatabaseCache<'ctx> {
+   |      ---- lifetime `'ctx` defined here
+50 |     fn get_value<'v, K1, KC>(
+   |                  -- lifetime `'v` defined here
+...
+63 |             let bitmap_ptr = db.get(txn, db_key)?.map(Cow::Borrowed);
+   |                              ^^^^^^^^^^^^^^^^^^^ argument requires that `'ctx` must outlive `'v`
+   |
+   = help: consider adding the following bound: `'ctx: 'v`
+
+error[E0621]: explicit lifetime required in the type of `txn`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:63:30
+   |
+63 |             let bitmap_ptr = db.get(txn, db_key)?.map(Cow::Borrowed);
+   |                              ^^^^^^^^^^^^^^^^^^^ lifetime `'v` required
+   |
+help: add explicit lifetime `'v` to the type of `txn`
+   |
+51 -         txn: &'ctx RoTxn<'_>,
+51 +         txn: &'ctx memory::RoTxn<'v>,
+   |
+
+help: `'ctx` and `'v` must be the same: replace one with the other
+
+error: lifetime may not live long enough
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:97:39
+   |
+49 | impl<'ctx> DatabaseCache<'ctx> {
+   |      ---- lifetime `'ctx` defined here
+...
+86 |     fn get_value_length<'v, K1, KC>(
+   |                         -- lifetime `'v` defined here
+...
+97 |         if let Entry::Vacant(entry) = cache.entry(cache_key) {
+   |                                       ^^^^^^^^^^^^^^^^^^^^^^ argument requires that `'v` must outlive `'ctx`
+   |
+   = help: consider adding the following bound: `'v: 'ctx`
+   = note: requirement occurs because of a mutable reference to `HashMap<K1, std::option::Option<Cow<'_, [u8]>>, BuildHasherDefault<FxHasher>>`
+   = note: mutable references are invariant over their type parameter
+   = help: see <https://doc.rust-lang.org/nomicon/subtyping.html> for more information about variance
+
+error: lifetime may not live long enough
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:98:30
+   |
+49 | impl<'ctx> DatabaseCache<'ctx> {
+   |      ---- lifetime `'ctx` defined here
+...
+86 |     fn get_value_length<'v, K1, KC>(
+   |                         -- lifetime `'v` defined here
+...
+98 |             let bitmap_ptr = db.get(txn, db_key)?.map(Cow::Borrowed);
+   |                              ^^^^^^^^^^^^^^^^^^^ argument requires that `'ctx` must outlive `'v`
+   |
+   = help: consider adding the following bound: `'ctx: 'v`
+
+error[E0621]: explicit lifetime required in the type of `txn`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:98:30
+   |
+98 |             let bitmap_ptr = db.get(txn, db_key)?.map(Cow::Borrowed);
+   |                              ^^^^^^^^^^^^^^^^^^^ lifetime `'v` required
+   |
+help: add explicit lifetime `'v` to the type of `txn`
+   |
+87 -         txn: &'ctx RoTxn<'_>,
+87 +         txn: &'ctx memory::RoTxn<'v>,
+   |
+
+error: lifetime may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:131:29
+    |
+ 49 | impl<'ctx> DatabaseCache<'ctx> {
+    |      ---- lifetime `'ctx` defined here
+...
+114 |     fn get_value_from_keys<'v, K1, KC, MF>(
+    |                            -- lifetime `'v` defined here
+...
+131 |             let bitmap_ptr: Option<Cow<'ctx, [u8]>> = match db_keys {
+    |                             ^^^^^^^^^^^^^^^^^^^^^^^ type annotation requires that `'v` must outlive `'ctx`
+    |
+    = help: consider adding the following bound: `'v: 'ctx`
+
+error: lifetime may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:133:26
+    |
+ 49 | impl<'ctx> DatabaseCache<'ctx> {
+    |      ---- lifetime `'ctx` defined here
+...
+114 |     fn get_value_from_keys<'v, K1, KC, MF>(
+    |                            -- lifetime `'v` defined here
+...
+133 |                 [key] => db.get(txn, key)?.map(Cow::Borrowed),
+    |                          ^^^^^^^^^^^^^^^^ argument requires that `'ctx` must outlive `'v`
+    |
+    = help: consider adding the following bound: `'ctx: 'v`
+
+error[E0621]: explicit lifetime required in the type of `txn`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:133:26
+    |
+133 |                 [key] => db.get(txn, key)?.map(Cow::Borrowed),
+    |                          ^^^^^^^^^^^^^^^^ lifetime `'v` required
+    |
+help: add explicit lifetime `'v` to the type of `txn`
+    |
+115 -         txn: &'ctx RoTxn<'_>,
+115 +         txn: &'ctx memory::RoTxn<'v>,
+    |
+
+error[E0597]: `key` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:586:44
+    |
+172 | impl<'ctx> SearchContext<'ctx> {
+    |      ---- lifetime `'ctx` defined here
+...
+579 |                 let mut key = self.word_interner.get(word).as_bytes().to_owned();
+    |                     ------- binding `key` declared here
+...
+586 |                     .prefix_iter(self.txn, &key)?
+    |                                            ^^^^ borrowed value does not live long enough
+...
+591 |                     self.db_cache.word_fid_docids.insert((word, fid), Some(Cow::Borrowed(value)));
+    |                     ----------------------------------------------------------------------------- argument requires that `key` is borrowed for `'ctx`
+...
+596 |             }
+    |             - `key` dropped here while still borrowed
+
+error[E0597]: `key` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:612:44
+    |
+172 |   impl<'ctx> SearchContext<'ctx> {
+    |        ---- lifetime `'ctx` defined here
+...
+605 |                   let mut key = self.word_interner.get(word_prefix).as_bytes().to_owned();
+    |                       ------- binding `key` declared here
+...
+612 |                       .prefix_iter(self.txn, &key)?
+    |                                              ^^^^ borrowed value does not live long enough
+...
+617 | /                     self.db_cache
+618 | |                         .word_prefix_fid_docids
+619 | |                         .insert((word_prefix, fid), Some(Cow::Borrowed(value)));
+    | |_______________________________________________________________________________- argument requires that `key` is borrowed for `'ctx`
+...
+624 |               }
+    |               - `key` dropped here while still borrowed
+
+error[E0597]: `key` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:672:44
+    |
+172 |   impl<'ctx> SearchContext<'ctx> {
+    |        ---- lifetime `'ctx` defined here
+...
+665 |                   let mut key = self.word_interner.get(word).as_bytes().to_owned();
+    |                       ------- binding `key` declared here
+...
+672 |                       .prefix_iter(self.txn, &key)?
+    |                                              ^^^^ borrowed value does not live long enough
+...
+677 | /                     self.db_cache
+678 | |                         .word_position_docids
+679 | |                         .insert((word, position), Some(Cow::Borrowed(value)));
+    | |_____________________________________________________________________________- argument requires that `key` is borrowed for `'ctx`
+...
+684 |               }
+    |               - `key` dropped here while still borrowed
+
+error[E0597]: `key` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/db_cache.rs:703:44
+    |
+172 |   impl<'ctx> SearchContext<'ctx> {
+    |        ---- lifetime `'ctx` defined here
+...
+696 |                   let mut key = self.word_interner.get(word_prefix).as_bytes().to_owned();
+    |                       ------- binding `key` declared here
+...
+703 |                       .prefix_iter(self.txn, &key)?
+    |                                              ^^^^ borrowed value does not live long enough
+...
+708 | /                     self.db_cache
+709 | |                         .word_prefix_position_docids
+710 | |                         .insert((word_prefix, position), Some(Cow::Borrowed(value)));
+    | |____________________________________________________________________________________- argument requires that `key` is borrowed for `'ctx`
+...
+715 |               }
+    |               - `key` dropped here while still borrowed
+
+error[E0716]: temporary value dropped while borrowed
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/new/exact_attribute.rs:219:40
+    |
+219 |                         .get(ctx.txn, &(fid, count_all_positions as u8))?;
+    |                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^  - temporary value is freed at the end of this statement
+    |                                        |
+    |                                        creates a temporary value which is freed while still in use
+220 |
+221 |                     match bitmap_bytes {
+    |                           ------------ borrow later used here
+    |
+    = note: consider using a `let` binding to create a longer lived value
+
+warning: unused variable: `embedder_name`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/mod.rs:261:17
+    |
+261 |                 embedder_name,
+    |                 ^^^^^^^^^^^^^ help: try ignoring the field: `embedder_name: _`
+
+warning: unused variable: `embedder`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/mod.rs:262:17
+    |
+262 |                 embedder,
+    |                 ^^^^^^^^ help: try ignoring the field: `embedder: _`
+
+warning: unused variable: `quantized`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/mod.rs:263:17
+    |
+263 |                 quantized,
+    |                 ^^^^^^^^^ help: try ignoring the field: `quantized: _`
+
+warning: value assigned to `query_vector` is never read
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/search/mod.rs:267:21
+    |
+267 |                     query_vector = Some(vector.clone());
+    |                     ^^^^^^^^^^^^
+    |
+    = help: maybe it is overwritten before being read?
+
+error[E0597]: `level_0_prefix` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/bulk.rs:216:32
+    |
+198 |     fn read_level_0<'t>(
+    |                     -- lifetime `'t` defined here
+...
+209 |         let mut level_0_prefix = vec![];
+    |             ------------------ binding `level_0_prefix` declared here
+...
+216 |             .prefix_iter(rtxn, level_0_prefix.as_slice())?
+    |                                ^^^^^^^^^^^^^^ borrowed value does not live long enough
+...
+233 |                 handle_group(&bitmaps, left_bound)?;
+    |                 ---------------------------------- argument requires that `level_0_prefix` is borrowed for `'t`
+...
+244 |     }
+    |     - `level_0_prefix` dropped here while still borrowed
+
+error[E0597]: `parent_key_right_bound` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/facet/mod.rs:718:51
+    |
+712 |             let parent_key_right_bound = FacetGroupKey {
+    |                 ---------------------- binding `parent_key_right_bound` declared here
+...
+718 |                 .get_lower_than_or_equal_to(rtxn, &parent_key_right_bound)?
+    |                                                   ^^^^^^^^^^^^^^^^^^^^^^^ borrowed value does not live long enough
+...
+745 |             if let Some(current_parent_facet_value) = current_parent_facet_value {
+    |                                                       -------------------------- borrow later used here
+...
+771 |         }
+    |         - `parent_key_right_bound` dropped here while still borrowed
+
+warning: unused variable: `inner_settings_diff`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:1668:17
+     |
+1668 |             let inner_settings_diff = InnerIndexSettingsDiff::new(
+     |                 ^^^^^^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_inner_settings_diff`
+
+warning: unused variable: `with_fragments`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:2303:9
+     |
+2303 |     let with_fragments = {
+     |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_with_fragments`
+
+warning: variable does not need to be mutable
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/update/settings.rs:2270:9
+     |
+2270 |         mut indexing_embedder,
+     |         ----^^^^^^^^^^^^^^^^^
+     |         |
+     |         help: remove this `mut`
+
+warning: unused variable: `cache_cap`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:181:9
+    |
+181 |         cache_cap: usize,
+    |         ^^^^^^^^^
+    |
+help: if this is intentional, prefix it with an underscore
+    |
+181 |         _cache_cap: usize,
+    |         +
+help: you might have meant to pattern match on the similarly named constant `MAX_WORD_LENGTH`
+    |
+181 -         cache_cap: usize,
+181 +         MAX_WORD_LENGTH: usize,
+    |
+
+warning: unused variable: `ip_policy`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:182:9
+    |
+182 |         ip_policy: http_client::policy::IpPolicy,
+    |         ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_ip_policy`
+
+warning: unused variable: `deadline`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:240:9
+    |
+240 |         deadline: Option<Instant>,
+    |         ^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_deadline`
+
+warning: unused variable: `threads`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:294:9
+    |
+294 |         threads: &ThreadPoolNoAbort,
+    |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_threads`
+
+warning: unused variable: `embedder_stats`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:295:9
+    |
+295 |         embedder_stats: &EmbedderStats,
+    |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_embedder_stats`
+
+warning: unused variable: `threads`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:322:9
+    |
+322 |         threads: &ThreadPoolNoAbort,
+    |         ^^^^^^^ help: if this is intentional, prefix it with an underscore: `_threads`
+
+warning: unused variable: `embedder_stats`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/embedder/mod.rs:323:9
+    |
+323 |         embedder_stats: &EmbedderStats,
+    |         ^^^^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_embedder_stats`
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1623:13
+     |
+1623 | /             (
+1624 | |                 HuggingFace,
+1625 | |                 Source | Model | Revision | Pooling | DocumentTemplate | DocumentTemplateMaxBytes,
+1626 | |                 _,
+1627 | |             ) => FieldStatus::Allowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1623:13
+     |
+1605 |               (_, DocumentTemplate | DocumentTemplateMaxBytes, Search) => FieldStatus::Disallowed,
+     |               -------------------------------------------------------- matches some of the same values
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+1623 | /             (
+1624 | |                 HuggingFace,
+1625 | |                 Source | Model | Revision | Pooling | DocumentTemplate | DocumentTemplateMaxBytes,
+1626 | |                 _,
+1627 | |             ) => FieldStatus::Allowed,
+     | |_____________^ collectively making this unreachable
+     = note: `#[warn(unreachable_patterns)]` (part of `#[warn(unused)]`) on by default
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1628:13
+     |
+1628 | /             (
+1629 | |                 HuggingFace,
+1630 | |                 ApiKey | Dimensions | Url | IndexingFragments | SearchFragments | Request
+1631 | |                 | Response | Headers | SearchEmbedder | IndexingEmbedder,
+1632 | |                 _,
+1633 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1628:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1628 | /             (
+1629 | |                 HuggingFace,
+1630 | |                 ApiKey | Dimensions | Url | IndexingFragments | SearchFragments | Request
+1631 | |                 | Response | Headers | SearchEmbedder | IndexingEmbedder,
+1632 | |                 _,
+1633 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1634:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches all the relevant values
+...
+1634 |               (Ollama, Model, _) => FieldStatus::Mandatory,
+     |               ^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1635:13
+     |
+1635 | /             (
+1636 | |                 Ollama,
+1637 | |                 Source | DocumentTemplate | DocumentTemplateMaxBytes | Url | ApiKey | Dimensions,
+1638 | |                 _,
+1639 | |             ) => FieldStatus::Allowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1635:13
+     |
+1605 |               (_, DocumentTemplate | DocumentTemplateMaxBytes, Search) => FieldStatus::Disallowed,
+     |               -------------------------------------------------------- matches some of the same values
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+...
+1635 | /             (
+1636 | |                 Ollama,
+1637 | |                 Source | DocumentTemplate | DocumentTemplateMaxBytes | Url | ApiKey | Dimensions,
+1638 | |                 _,
+1639 | |             ) => FieldStatus::Allowed,
+     | |_____________^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1640:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1640 | /             (
+1641 | |                 Ollama,
+1642 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1643 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1644 | |                 _,
+1645 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1646:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches all the relevant values
+...
+1646 |               (UserProvided, Dimensions, _) => FieldStatus::Mandatory,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1647:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches all the relevant values
+...
+1647 |               (UserProvided, Source, _) => FieldStatus::Allowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1648:13
+     |
+1648 | /             (
+1649 | |                 UserProvided,
+1650 | |                 Model
+1651 | |                 | Revision
+...    |
+1664 | |                 _,
+1665 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1648:13
+     |
+1605 |               (_, DocumentTemplate | DocumentTemplateMaxBytes, Search) => FieldStatus::Disallowed,
+     |               -------------------------------------------------------- matches some of the same values
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1648 | /             (
+1649 | |                 UserProvided,
+1650 | |                 Model
+1651 | |                 | Revision
+...    |
+1664 | |                 _,
+1665 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1666:13
+     |
+1666 |             (Rest, Url | Request | Response, _) => FieldStatus::Mandatory,
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1666:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1666 |               (Rest, Url | Request | Response, _) => FieldStatus::Mandatory,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1667:13
+     |
+1667 | /             (
+1668 | |                 Rest,
+1669 | |                 Source
+1670 | |                 | ApiKey
+...    |
+1675 | |                 _,
+1676 | |             ) => FieldStatus::Allowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1667:13
+     |
+1605 |               (_, DocumentTemplate | DocumentTemplateMaxBytes, Search) => FieldStatus::Disallowed,
+     |               -------------------------------------------------------- matches some of the same values
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1667 | /             (
+1668 | |                 Rest,
+1669 | |                 Source
+1670 | |                 | ApiKey
+...    |
+1675 | |                 _,
+1676 | |             ) => FieldStatus::Allowed,
+     | |_____________^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1677:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1677 |               (Rest, IndexingFragments, NotNested | Indexing) => FieldStatus::Allowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1678:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1678 |               (Rest, IndexingFragments, Search) => FieldStatus::Disallowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1679:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1679 |               (Rest, SearchFragments, NotNested | Search) => FieldStatus::Allowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1680:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1680 |               (Rest, SearchFragments, Indexing) => FieldStatus::Disallowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1681:13
+     |
+1681 |             (Rest, Model | Revision | Pooling | SearchEmbedder | IndexingEmbedder, _) => {
+     |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1681:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1681 |               (Rest, Model | Revision | Pooling | SearchEmbedder | IndexingEmbedder, _) => {
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ collectively making this unreachable
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1684:13
+     |
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches all the relevant values
+...
+1684 |               (Composite, SearchEmbedder | IndexingEmbedder, _) => FieldStatus::Mandatory,
+     |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1685:13
+     |
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches all the relevant values
+...
+1685 |               (Composite, Source, _) => FieldStatus::Allowed,
+     |               ^^^^^^^^^^^^^^^^^^^^^^ no value can reach this
+
+warning: unreachable pattern
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1686:13
+     |
+1686 | /             (
+1687 | |                 Composite,
+1688 | |                 Model
+1689 | |                 | Revision
+...    |
+1701 | |                 _,
+1702 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ no value can reach this
+     |
+note: multiple earlier patterns match some of the same values
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1686:13
+     |
+1605 |               (_, DocumentTemplate | DocumentTemplateMaxBytes, Search) => FieldStatus::Disallowed,
+     |               -------------------------------------------------------- matches some of the same values
+1606 | /             (
+1607 | |                 OpenAi,
+1608 | |                 Source
+1609 | |                 | Model
+...    |
+1615 | |                 _,
+1616 | |             ) => FieldStatus::Allowed,
+     | |_____________- matches some of the same values
+1617 | /             (
+1618 | |                 OpenAi,
+1619 | |                 Revision | Pooling | IndexingFragments | SearchFragments | Request | Response
+1620 | |                 | Headers | SearchEmbedder | IndexingEmbedder,
+1621 | |                 _,
+1622 | |             ) => FieldStatus::Disallowed,
+     | |_____________- matches some of the same values
+...
+1686 | /             (
+1687 | |                 Composite,
+1688 | |                 Model
+1689 | |                 | Revision
+...    |
+1701 | |                 _,
+1702 | |             ) => FieldStatus::Disallowed,
+     | |_____________^ collectively making this unreachable
+
+warning: unused variable: `OpenAi`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1607:17
+     |
+1607 |                 OpenAi,
+     |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_OpenAi`
+
+warning: unused variable: `OpenAi`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1618:17
+     |
+1618 |                 OpenAi,
+     |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_OpenAi`
+
+warning: unused variable: `HuggingFace`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1624:17
+     |
+1624 |                 HuggingFace,
+     |                 ^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_HuggingFace`
+
+warning: unused variable: `HuggingFace`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1629:17
+     |
+1629 |                 HuggingFace,
+     |                 ^^^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_HuggingFace`
+
+warning: unused variable: `Ollama`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1634:14
+     |
+1634 |             (Ollama, Model, _) => FieldStatus::Mandatory,
+     |              ^^^^^^ help: if this is intentional, prefix it with an underscore: `_Ollama`
+
+warning: unused variable: `Ollama`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1636:17
+     |
+1636 |                 Ollama,
+     |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_Ollama`
+
+warning: unused variable: `Ollama`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1641:17
+     |
+1641 |                 Ollama,
+     |                 ^^^^^^ help: if this is intentional, prefix it with an underscore: `_Ollama`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1666:14
+     |
+1666 |             (Rest, Url | Request | Response, _) => FieldStatus::Mandatory,
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1668:17
+     |
+1668 |                 Rest,
+     |                 ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1677:14
+     |
+1677 |             (Rest, IndexingFragments, NotNested | Indexing) => FieldStatus::Allowed,
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1678:14
+     |
+1678 |             (Rest, IndexingFragments, Search) => FieldStatus::Disallowed,
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1679:14
+     |
+1679 |             (Rest, SearchFragments, NotNested | Search) => FieldStatus::Allowed,
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1680:14
+     |
+1680 |             (Rest, SearchFragments, Indexing) => FieldStatus::Disallowed,
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Rest`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1681:14
+     |
+1681 |             (Rest, Model | Revision | Pooling | SearchEmbedder | IndexingEmbedder, _) => {
+     |              ^^^^ help: if this is intentional, prefix it with an underscore: `_Rest`
+
+warning: unused variable: `Composite`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1684:14
+     |
+1684 |             (Composite, SearchEmbedder | IndexingEmbedder, _) => FieldStatus::Mandatory,
+     |              ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_Composite`
+
+warning: unused variable: `Composite`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1685:14
+     |
+1685 |             (Composite, Source, _) => FieldStatus::Allowed,
+     |              ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_Composite`
+
+warning: unused variable: `Composite`
+    --> /home/svnbjrn/dev/meilisearch/crates/milli/src/vector/settings.rs:1687:17
+     |
+1687 |                 Composite,
+     |                 ^^^^^^^^^ help: if this is intentional, prefix it with an underscore: `_Composite`
+
+warning: unused variable: `len`
+  --> /home/svnbjrn/dev/meilisearch/crates/milli/src/compat/tempfile.rs:63:27
+   |
+63 |     pub fn set_len(&self, len: u64) -> io::Result<()> {
+   |                           ^^^
+   |
+help: if this is intentional, prefix it with an underscore
+   |
+63 |     pub fn set_len(&self, _len: u64) -> io::Result<()> {
+   |                           +
+help: you might have meant to pattern match on the similarly named constant `CANDIDATES_THRESHOLD`
+   |
+63 -     pub fn set_len(&self, len: u64) -> io::Result<()> {
+63 +     pub fn set_len(&self, search::facet::facet_distribution::CANDIDATES_THRESHOLD: u64) -> io::Result<()> {
+   |
+
+error[E0597]: `inner` does not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:336:27
+    |
+330 |     pub fn get<'a, T>(&self, txn: &'a RoTxn<T>, key: &'a <KC as BytesEncode<'a>>::EItem) -> Result<Option<DC::DItem>>
+    |                -- lifetime `'a` defined here
+...
+334 |         let inner = txn.inner.read().map_err(|_| Error::Mdb(MdbError::Other))?;
+    |             ----- binding `inner` declared here
+335 |
+336 |         if let Some(db) = inner.dbs.get(&self.id) {
+    |                           ^^^^^ borrowed value does not live long enough
+337 |             if let Some(bytes) = db.get(&*key_bytes) {
+338 |                  return Ok(Some(DC::bytes_decode(bytes).map_err(Error::Decoding)?));
+    |                                 ----------------------- argument requires that `inner` is borrowed for `'a`
+...
+342 |     }
+    |     - `inner` dropped here while still borrowed
+
+warning: variable does not need to be mutable
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:469:14
+    |
+469 |          let mut iter = self.iter(txn)?;
+    |              ----^^^^
+    |              |
+    |              help: remove this `mut`
+
+warning: unused variable: `txn`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:475:44
+    |
+475 |     pub fn delete_range<'txn, T, R>(&self, txn: &'txn mut RwTxn<T>, range: &R) -> Result<usize> {
+    |                                            ^^^ help: if this is intentional, prefix it with an underscore: `_txn`
+
+warning: unused variable: `range`
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:475:69
+    |
+475 |     pub fn delete_range<'txn, T, R>(&self, txn: &'txn mut RwTxn<T>, range: &R) -> Result<usize> {
+    |                                                                     ^^^^^ help: if this is intentional, prefix it with an underscore: `_range`
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:484:24
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+484 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:484:24
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+484 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:484:24
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+484 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:484:24
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+484 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:485:9
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+485 |         iter.next().transpose()
+    |         ^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:485:9
+    |
+481 |     pub fn first<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                  ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+485 |         iter.next().transpose()
+    |         ^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+482 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:491:24
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+491 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:491:24
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+491 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:491:24
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+491 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:491:24
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+491 |         let mut iter = self.iter(txn)?;
+    |                        ^^^^^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `KC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:492:9
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `KC` must be valid for the lifetime `'txn` as defined here...
+...
+492 |         iter.next_back().transpose()
+    |         ^^^^^^^^^^^^^^^^ ...so that the type `KC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, KC: 'txn
+    |                                                       ++++++++++
+
+error[E0309]: the parameter type `DC` may not live long enough
+   --> /home/svnbjrn/dev/meilisearch/crates/milli/src/storage/memory.rs:492:9
+    |
+488 |     pub fn last<'txn, T>(&self, txn: &'txn RoTxn<T>) -> Result<Option<(KC::DItem, DC::DItem)>>
+    |                 ---- the parameter type `DC` must be valid for the lifetime `'txn` as defined here...
+...
+492 |         iter.next_back().transpose()
+    |         ^^^^^^^^^^^^^^^^ ...so that the type `DC` will meet its required lifetime bounds
+    |
+help: consider adding an explicit lifetime bound
+    |
+489 |     where KC: BytesDecode<'txn>, DC: BytesDecode<'txn>, DC: 'txn
+    |                                                       ++++++++++
+
+Some errors have detailed explanations: E0004, E0061, E0220, E0277, E0282, E0283, E0308, E0309, E0412...
+For more information about an error, try `rustc --explain E0004`.
+warning: `milli` (lib) generated 92 warnings
+error: could not compile `milli` (lib) due to 140 previous errors; 92 warnings emitted

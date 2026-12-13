@@ -11,6 +11,14 @@
 use serde::{Deserialize, Serialize};
 use std::collections::HashSet;
 use std::path::Path;
+#[cfg(target_arch = "wasm32")]
+mod symspell_stub {
+    pub struct Suggestion {
+        pub term: String,
+        pub distance: i64,
+    }
+}
+#[cfg(not(target_arch = "wasm32"))]
 use symspell::{SymSpell, SymSpellBuilder, UnicodeStringStrategy, Verbosity};
 
 use crate::core::preprocessing::error::{PreprocessingError, Result};
@@ -208,8 +216,12 @@ fn calculate_confidence(original: &str, corrected: &str, edit_distance: i64) -> 
 /// SymSpell provides O(1) lookup speed for spell checking by pre-computing
 /// all possible deletion variants of dictionary words.
 pub struct TypoCorrector {
+
     /// The SymSpell instance for spell checking.
+    #[cfg(not(target_arch = "wasm32"))]
     symspell: SymSpell<UnicodeStringStrategy>,
+    #[cfg(target_arch = "wasm32")]
+    symspell: (),
     /// Configuration for typo tolerance.
     config: TypoConfig,
     /// Set of protected words (lowercase) that should never be corrected.
@@ -228,6 +240,7 @@ impl TypoCorrector {
     /// Note: You must load a dictionary before using the corrector.
     /// Use `load_dictionary` or `load_dictionary_from_file` to load words.
     pub fn new(config: TypoConfig) -> Result<Self> {
+        #[cfg(not(target_arch = "wasm32"))]
         let symspell: SymSpell<UnicodeStringStrategy> = SymSpellBuilder::default()
             .max_dictionary_edit_distance(config.max_edit_distance)
             .prefix_length(7)
@@ -236,6 +249,9 @@ impl TypoCorrector {
             .map_err(|e| PreprocessingError::InvalidConfig(
                 format!("Failed to build SymSpell engine: {}", e),
             ))?;
+
+        #[cfg(target_arch = "wasm32")]
+        let symspell = ();
 
         Ok(Self {
             symspell,
@@ -304,12 +320,15 @@ impl TypoCorrector {
     /// Programmatically loaded dictionaries are NOT preserved.
     pub fn reload_dictionaries(&mut self) -> Result<()> {
         // Create a fresh SymSpell instance
-        self.symspell = SymSpellBuilder::default()
-            .max_dictionary_edit_distance(self.config.max_edit_distance)
-            .prefix_length(7)
-            .count_threshold(1)
-            .build()
-            .map_err(|e| PreprocessingError::DictionaryLoad(e.to_string()))?;
+        #[cfg(not(target_arch = "wasm32"))]
+        {
+            self.symspell = SymSpellBuilder::default()
+                .max_dictionary_edit_distance(self.config.max_edit_distance)
+                .prefix_length(7)
+                .count_threshold(1)
+                .build()
+                .map_err(|e| PreprocessingError::DictionaryLoad(e.to_string()))?;
+        }
 
         self.dictionary_loaded = false;
 
@@ -379,8 +398,12 @@ impl TypoCorrector {
 
         // SymSpell expects: term frequency (space-separated)
         // The term_index is 0 (first column), count_index is 1 (second column)
+        #[cfg(not(target_arch = "wasm32"))]
         let loaded = self.symspell
             .load_dictionary(path.to_str().unwrap_or_default(), 0, 1, " ");
+
+        #[cfg(target_arch = "wasm32")]
+        let loaded = false;
 
         if !loaded {
             return Err(PreprocessingError::DictionaryNotFound(
@@ -406,8 +429,12 @@ impl TypoCorrector {
         }
 
         // Load bigram dictionary: term1 term2 frequency
+        #[cfg(not(target_arch = "wasm32"))]
         let loaded = self.symspell
             .load_bigram_dictionary(path.to_str().unwrap_or_default(), 0, 2, " ");
+
+        #[cfg(target_arch = "wasm32")]
+        let loaded = false;
 
         if !loaded {
             return Err(PreprocessingError::DictionaryNotFound(
@@ -429,6 +456,7 @@ impl TypoCorrector {
         for (word, frequency) in entries {
             // Format as "word frequency" for load_dictionary_line
             let line = format!("{} {}", word.as_ref(), frequency);
+            #[cfg(not(target_arch = "wasm32"))]
             self.symspell.load_dictionary_line(&line, 0, 1, " ");
         }
         self.dictionary_loaded = true;
@@ -445,6 +473,7 @@ impl TypoCorrector {
         for word in words {
             // Use frequency of 1 for words without frequency data
             let line = format!("{} 1", word.as_ref());
+            #[cfg(not(target_arch = "wasm32"))]
             self.symspell.load_dictionary_line(&line, 0, 1, " ");
         }
         self.dictionary_loaded = true;
@@ -491,7 +520,11 @@ impl TypoCorrector {
         }
 
         // Look up the word in the dictionary
+        #[cfg(not(target_arch = "wasm32"))]
         let suggestions = self.symspell.lookup(word, Verbosity::Top, max_distance);
+
+        #[cfg(target_arch = "wasm32")]
+        let suggestions: Vec<symspell_stub::Suggestion> = Vec::new();
 
         // Get the best suggestion if it's different from the original
         suggestions.into_iter().next().and_then(|suggestion| {
@@ -547,7 +580,11 @@ impl TypoCorrector {
             return (query.to_string(), Vec::new());
         }
 
+        #[cfg(not(target_arch = "wasm32"))]
         let suggestions = self.symspell.lookup_compound(query, self.config.max_edit_distance);
+
+        #[cfg(target_arch = "wasm32")]
+        let suggestions: Vec<symspell_stub::Suggestion> = Vec::new();
 
         if let Some(suggestion) = suggestions.first() {
             if suggestion.term != query {
